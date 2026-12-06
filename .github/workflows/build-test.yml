@@ -1,16 +1,11 @@
 name: BUILD TEST
 
 on:
+  # Leave PRs unfiltered so every PR can report the required `test` check.
   pull_request:
     branches: [main]
-    paths:
-      - 'Projects/**'
-      - 'Tuist/**'
-      - 'Tuist.swift'
-      - 'Project.swift'
-      - 'Workspace.swift'
-      - 'mise.toml'
-      - '.github/workflows/build-test.yml'
+  push:
+    branches: [main]
   workflow_dispatch:
 
 concurrency:
