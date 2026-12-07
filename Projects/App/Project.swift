@@ -6,7 +6,7 @@ let project = Project(
     settings: .settings(
         base: SettingsDictionary()
             .marketingVersion("1.2.1")
-            .currentProjectVersion("3")
+            .currentProjectVersion("1")
             .automaticCodeSigning(devTeam: "M29A6H95KD"),
         configurations: [
             .debug(
