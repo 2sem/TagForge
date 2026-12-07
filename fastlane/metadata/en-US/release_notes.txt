@@ -1,6 +1,1 @@
-Meet typo variants!
-
-• Generate realistic typo variants of your words — turn them on from the new options in the tag generator.
-• Smarter typos for Korean and English: variants follow how each language is really mistyped, and the most likely ones come first.
-• Sync status messages are now properly localized.
-• Under-the-hood stability improvements and crash reporting.
+When your word set has just one word, TagForge now shows a hint to add one more before generating tags.
