@@ -338,8 +338,9 @@ private func TagChipListView() -> some View {
     }
 
     private func GenerateTagsView() -> some View {
-        let canGenerate = (viewModel.currentWordSet.words?.count ?? 0) > 1
-        return VStack(spacing: 20) {
+        let wordCount = viewModel.currentWordSet.words?.count ?? 0
+        let canGenerate = wordCount > 1
+        return VStack(spacing: 8) {
             Button(action: {
                 isGenerating = true
                 withAnimation(.spring()) {
@@ -366,6 +367,14 @@ private func TagChipListView() -> some View {
             }
             .buttonStyle(PlainButtonStyle())
             .disabled(!canGenerate)
+
+            if wordCount == 1 {
+                Text("Add one more word to generate tags.")
+                    .font(.footnote)
+                    .foregroundStyle(.secondary)
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
         }
         .padding(.vertical, 8)
     }
