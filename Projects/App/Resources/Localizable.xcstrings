@@ -202,6 +202,23 @@
         }
       }
     },
+    "Add one more word to generate tags." : {
+      "comment" : "Shown beneath the disabled Generate Tags button when the current set contains exactly one word.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add one more word to generate tags."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "태그를 생성하려면 단어를 하나 더 추가하세요."
+          }
+        }
+      }
+    },
     "Add some tags." : {
       "extractionState" : "manual",
       "localizations" : {
