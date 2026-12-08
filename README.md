@@ -20,18 +20,22 @@ TagForge lets you build word sets and generate all possible hashtag combinations
 ## Getting Started
 
 ```bash
-# Install mise (if not already installed)
-curl https://mise.run | sh
-
-# Install Tuist and dependencies
-mise install
-tuist install
-
-# Generate Xcode project
-tuist generate --no-open
+make setup  # Install pinned Tuist and packages, then generate App.xcworkspace
+make o      # Generate and open the workspace in Xcode
 ```
 
-Open `App.xcworkspace` in Xcode to build and run.
+`make setup` installs mise via Homebrew if mise is not already on your `PATH`.
+Run `make` to list shortcuts. Common commands:
+
+| Command | Action |
+|---|---|
+| `make ig` | Install dependencies and generate without opening Xcode |
+| `make b` | Build the generated workspace for iOS Simulator |
+| `make t` | Run tests |
+| `make go` | Install dependencies, generate, and build |
+| `make ar` | Remove this checkout’s `Tuist/.build`, reinstall, and archive from source with dSYMs |
+
+`make clean` (`make c`) removes only this checkout’s `Tuist/.build`. It leaves shared Tuist and SwiftPM caches, Xcode DerivedData, and other checkouts untouched.
 
 ## Architecture
 
