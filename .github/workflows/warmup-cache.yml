@@ -3,15 +3,10 @@ name: WARMUP CACHE
 # Keeps the Tuist/SwiftPM caches used by BUILD TEST alive on the default branch.
 # GitHub evicts caches unused for 7 days, so refresh weekly.
 # Not used by DEPLOY IOS.
+# Avoid a push trigger: BUILD TEST already runs on every push to main.
 on:
   schedule:
     - cron: '0 18 * * 0' # every Sunday 18:00 UTC (Monday 03:00 KST)
-  push:
-    branches: [main]
-    paths:
-      - 'Tuist/Package.resolved'
-      - 'mise.toml'
-      - '.github/workflows/warmup-cache.yml'
   workflow_dispatch:
 
 concurrency:
